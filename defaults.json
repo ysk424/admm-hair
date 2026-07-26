@@ -1,0 +1,32 @@
+{
+  "linear_density_g_m": 10.0,
+  "gravity": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "global_damping": 0.05,
+  "max_linear_velocity": 2.0,
+  "joint_stiffness_exponent": 6.0,
+  "bend_stiffness_exponent": -3.0,
+  "bend_damping": 0.1,
+  "main_iterations": 8,
+  "pinned_rods": 2,
+  "rod_radius_mm": 0.8,
+  "contact_margin_mm": 2.2,
+  "friction": 0.1,
+  "restitution": 0.0,
+  "contact_priority_passes": 2,
+  "collision_backend": "BONE_GUIDED_OPTIX",
+  "bone_sample_spacing_mm": 10.0,
+  "bone_hysteresis_mm": 10.0,
+  "collision_prediction_distance_mm": 10.0,
+  "adaptive_substeps": true,
+  "minimum_substeps": 4,
+  "maximum_substeps": 64,
+  "max_motion_per_substep_mm": 2.0,
+  "inactive_rod_threshold_mm": 0.1,
+  "surface_feedback_iterations": 4,
+  "deterministic": true,
+  "verbose_diagnostics": false
+}

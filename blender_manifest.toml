@@ -1,0 +1,67 @@
+schema_version = "1.0.0"
+
+id = "admm_hair"
+version = "0.1.0"
+name = "ADMM-Hair"
+tagline = "Predictive BGRP and particle ADMM hair simulation"
+maintainer = "Yoshihiko Tsukamoto <ysk424@hotmail.com>"
+type = "add-on"
+
+blender_version_min = "5.2.0"
+
+license = ["SPDX:MIT"]
+tags = ["Physics"]
+platforms = ["windows-x64"]
+
+[permissions]
+files = "Read and write ADMM simulation caches and recipe JSON files"
+
+[build]
+paths = [
+    "__init__.py",
+    "ui.py",
+    "blender_io.py",
+    "cache.py",
+    "diagnostics.py",
+    "recipe.py",
+    "simulation.py",
+    "defaults.json",
+    "recipes/default.json",
+    "recipes/restrained.json",
+    "recipes/anchored.json",
+    "recipes/soft_flow.json",
+    "recipes/heavy_wet.json",
+    "_admm_native_0_1_0.cp313-win_amd64.pyd",
+    "native/CMakeLists.txt",
+    "native/include/admm/common.cuh",
+    "native/include/admm/simulator.hpp",
+    "native/src/bindings.cpp",
+    "native/src/admm_simulator.cu",
+    "bone_guided_ray_projection/CMakeLists.txt",
+    "bone_guided_ray_projection/LICENSE",
+    "bone_guided_ray_projection/README.md",
+    "bone_guided_ray_projection/cmake/bgrpConfig.cmake.in",
+    "bone_guided_ray_projection/cmake/embed_binary.cmake",
+    "bone_guided_ray_projection/include/bgrp/bone_guided_ray_projection.hpp",
+    "bone_guided_ray_projection/include/bgrp/types.hpp",
+    "bone_guided_ray_projection/src/bgrp_device.cu",
+    "bone_guided_ray_projection/src/bone_guided_ray_projection.cpp",
+    "bone_guided_ray_projection/src/device_shared.hpp",
+    "bone_guided_ray_projection/src/embedded_optixir.hpp",
+    "bone_guided_ray_projection/src/optix_function_table.cpp",
+    "bone_guided_ray_projection/tests/bgrp_smoke.cpp",
+    "bone_guided_ray_projection/tools/package_source.ps1",
+    "tools/build_release.ps1",
+    "tools/benchmark_collision.py",
+    "tools/validate_native.py",
+    "tests/cache_format_check.py",
+    "tests/recipe_check.py",
+    "tests/blender_target_smoke.py",
+    "tests/blender_bgrp_smoke.py",
+    "tests/simulation_feedback_check.py",
+    "README.md",
+    "PARAMETERS.md",
+    "ADMM_IMPLEMENTATION_SPEC.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+]

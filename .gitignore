@@ -1,0 +1,12 @@
+/build/
+/native/build/
+/dist/
+/admm_cache/
+/xpbd_cache/
+/cprs_cache/
+/*.pyd
+/*.exp
+/*.lib
+*.pyc
+__pycache__/
+/.pytest_cache/
